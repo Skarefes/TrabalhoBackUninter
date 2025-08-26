@@ -1,0 +1,1 @@
+alter table tarefas change dataEntrega data_entrega varchar(10) not null;

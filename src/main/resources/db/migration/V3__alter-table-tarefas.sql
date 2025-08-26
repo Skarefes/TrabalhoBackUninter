@@ -1,0 +1,1 @@
+alter table tarefas change nome tarefa varchar(100) not null;
